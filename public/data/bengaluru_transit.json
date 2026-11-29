@@ -1,0 +1,568 @@
+{
+  "source": "BMTC GTFS / iloveblr.com Verified Stop Sequences",
+  "stops": [
+    {
+      "id": "hsr_layout",
+      "name": "HSR Layout Agara Junction / BDA Complex",
+      "canonicalStop": "HSR Layout",
+      "lat": 12.9121,
+      "lng": 77.6446,
+      "metroStation": "HSR Layout / Central Silk Board Interchange (Yellow Line)",
+      "metroLine": "Yellow Line",
+      "defaultBay": "Agara ORR Eastbound Stop",
+      "boardingNote": "Served by ORR 500-CA / 500-D / 500-A and 342-F / 340-C / KIA-8."
+    },
+    {
+      "id": "silk_board",
+      "name": "Central Silk Board Junction",
+      "canonicalStop": "Central Silk Board",
+      "lat": 12.9177,
+      "lng": 77.6238,
+      "metroStation": "Central Silk Board Interchange (Yellow & Pink Line)",
+      "metroLine": "Yellow Line",
+      "defaultBay": "ORR Eastbound Bay C (Towards HSR / Marathahalli)",
+      "boardingNote": "Eastbound Bay C goes to HSR/Marathahalli; Southbound goes to Electronic City."
+    },
+    {
+      "id": "btm_layout",
+      "name": "BTM Layout 2nd Stage / Udupi Garden",
+      "canonicalStop": "BTM Layout",
+      "lat": 12.9166,
+      "lng": 77.6101,
+      "metroStation": "Jayadeva Hospital Interchange Metro Station (Yellow Line)",
+      "metroLine": "Yellow Line",
+      "defaultBay": "Udupi Garden ORR Stop Bay 1",
+      "boardingNote": "Frequent 500-series & 201-series buses connect to Silk Board, HSR & Banashankari."
+    },
+    {
+      "id": "bellandur",
+      "name": "Bellandur Gate / EcoSpace ORR",
+      "canonicalStop": "Bellandur",
+      "lat": 12.926,
+      "lng": 77.6762,
+      "metroStation": "KR Puram Metro Station (via ORR Bus 500-D / 500-CA)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Bellandur ORR Service Lane Bay 1",
+      "boardingNote": "High-frequency ORR corridor stop between HSR Layout and Marathahalli."
+    },
+    {
+      "id": "marathahalli",
+      "name": "Marathahalli Bridge & ORR Junction",
+      "canonicalStop": "Marathahalli",
+      "lat": 12.9569,
+      "lng": 77.7011,
+      "metroStation": "KR Puram / Kundalahalli Purple Line (Feeder 500-D / 335-E)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Marathahalli Bridge Bay 1 (ITPL) / Bay 2 (KR Puram)",
+      "boardingNote": "Transfer hub intersecting Outer Ring Road (500-D/500-CA) and Old Airport Road (335-E)."
+    },
+    {
+      "id": "kundalahalli",
+      "name": "Kundalahalli Gate & Metro Station",
+      "canonicalStop": "Kundalahalli",
+      "lat": 12.9675,
+      "lng": 77.7155,
+      "metroStation": "Kundalahalli Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Kundalahalli Gate Bay 1",
+      "boardingNote": "Direct Purple Line Metro & BMTC 335-E corridor."
+    },
+    {
+      "id": "indiranagar",
+      "name": "Indiranagar Namma Metro & CMH Road",
+      "canonicalStop": "Indiranagar",
+      "lat": 12.9784,
+      "lng": 77.6408,
+      "metroStation": "Indiranagar Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "CMH Road Gate A Feeder Stop",
+      "boardingNote": "Elevated Purple Line station with accessible lifts and washrooms near Gate B."
+    },
+    {
+      "id": "domlur",
+      "name": "Domlur TTMC & Old Airport Road",
+      "canonicalStop": "Domlur",
+      "lat": 12.9609,
+      "lng": 77.6387,
+      "metroStation": "Indiranagar Metro Station (1.4 km north via 201-R)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Domlur TTMC Bay 2",
+      "boardingNote": "Connects Koramangala/HSR corridor and Old Airport Road (MG Road/Marathahalli)."
+    },
+    {
+      "id": "koramangala",
+      "name": "Koramangala Sony World / Water Tank Junction",
+      "canonicalStop": "Koramangala",
+      "lat": 12.9352,
+      "lng": 77.6245,
+      "metroStation": "Indiranagar / MG Road Metro (via 201-R / G-4)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Sony World Junction Bay 1",
+      "boardingNote": "Key link between HSR Layout, Silk Board, Indiranagar, and MG Road."
+    },
+    {
+      "id": "majestic",
+      "name": "Kempegowda Bus Station (Majestic)",
+      "canonicalStop": "Majestic",
+      "lat": 12.9767,
+      "lng": 77.5713,
+      "metroStation": "Nadaprabhu Kempegowda Station, Majestic (Purple & Green Line Interchange)",
+      "metroLine": "Purple & Green Line",
+      "defaultBay": "Platform 12 (Eastbound) / Platform 19 (Southbound)",
+      "boardingNote": "Use Subway Gate B to switch between BMTC platforms and Purple/Green Metro."
+    },
+    {
+      "id": "mg_road",
+      "name": "M.G. Road Boulevard & Metro Station",
+      "canonicalStop": "MG Road",
+      "lat": 12.9756,
+      "lng": 77.6066,
+      "metroStation": "Mahatma Gandhi Road Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Brigade Junction Stop, Bay 1",
+      "boardingNote": "Direct Purple Line access toward Whitefield (Kadugodi) & Challaghatta."
+    },
+    {
+      "id": "shivajinagar",
+      "name": "Shivajinagar Bus Terminus",
+      "canonicalStop": "Shivajinagar",
+      "lat": 12.9857,
+      "lng": 77.6057,
+      "metroStation": "Cubbon Park Metro Station (Purple Line - 950m)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Terminus Bay 4",
+      "boardingNote": "Major North & East Bengaluru arterial bus terminus."
+    },
+    {
+      "id": "corporation",
+      "name": "Corporation Circle / Hudson Circle",
+      "canonicalStop": "Corporation",
+      "lat": 12.9675,
+      "lng": 77.5871,
+      "metroStation": "Sir M. Visvesvaraya Station, Central College (Purple Line - 750m)",
+      "metroLine": "Purple Line",
+      "defaultBay": "NR Square / Corporation Bay 2",
+      "boardingNote": "Connects Majestic, MG Road, Jayanagar, and Banashankari corridors."
+    },
+    {
+      "id": "baiyappanahalli",
+      "name": "Baiyappanahalli Metro & Old Madras Rd",
+      "canonicalStop": "Baiyappanahalli",
+      "lat": 12.9907,
+      "lng": 77.6524,
+      "metroStation": "Baiyappanahalli Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Old Madras Road Gate 1 Stop",
+      "boardingNote": "Direct Purple Line access toward Whitefield (Kadugodi) and Majestic."
+    },
+    {
+      "id": "kr_puram",
+      "name": "K.R. Puram Railway & Metro Interchange",
+      "canonicalStop": "KR Puram",
+      "lat": 13.0012,
+      "lng": 77.6793,
+      "metroStation": "Krishnarajapura (KR Puram) Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "KR Puram ORR / Tin Factory Bus Bay A",
+      "boardingNote": "Skywalk connects Purple Line Metro, Indian Railways, and ORR BMTC transfer buses."
+    },
+    {
+      "id": "hoodi",
+      "name": "Hoodi Junction & Metro Station",
+      "canonicalStop": "Hoodi",
+      "lat": 12.9916,
+      "lng": 77.7159,
+      "metroStation": "Hoodi Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Hoodi Circle Eastbound Bay 1",
+      "boardingNote": "Served by Purple Line Metro and BMTC 500-CA / 304-E."
+    },
+    {
+      "id": "itpl",
+      "name": "ITPL Main Gate / Pattandur Agrahara Metro",
+      "canonicalStop": "ITPL",
+      "lat": 12.9855,
+      "lng": 77.7363,
+      "metroStation": "Pattandur Agrahara Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "ITPL Main Gate Bay 1",
+      "boardingNote": "Direct Purple Line Metro & BMTC 335-E / 500-CA hub."
+    },
+    {
+      "id": "kadugodi",
+      "name": "Kadugodi Bus Station / Whitefield Metro Terminal",
+      "canonicalStop": "Kadugodi",
+      "lat": 12.9958,
+      "lng": 77.7582,
+      "metroStation": "Whitefield (Kadugodi) Metro Station (Purple Line Terminal)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Kadugodi TTMC Platform 2",
+      "boardingNote": "Eastern terminal of Namma Metro Purple Line and BMTC 335-E / 500-CA."
+    },
+    {
+      "id": "jayanagar",
+      "name": "Jayanagar 4th Block TTMC & Metro",
+      "canonicalStop": "Jayanagar",
+      "lat": 12.9293,
+      "lng": 77.5824,
+      "metroStation": "Jayanagar Metro Station (Green Line)",
+      "metroLine": "Green Line",
+      "defaultBay": "Jayanagar TTMC Bay 4",
+      "boardingNote": "Major South Bengaluru TTMC and Green Line Metro station."
+    },
+    {
+      "id": "jp_nagar",
+      "name": "J.P. Nagar 6th Phase / Metro Station",
+      "canonicalStop": "JP Nagar",
+      "lat": 12.9073,
+      "lng": 77.5731,
+      "metroStation": "Jaya Prakash Nagar Metro Station (Green Line)",
+      "metroLine": "Green Line",
+      "defaultBay": "Sarakki Signal Stop Bay 1",
+      "boardingNote": "Served by Green Line Metro and Banashankari / Silk Board feeder buses."
+    },
+    {
+      "id": "banashankari",
+      "name": "Banashankari TTMC & Metro Station",
+      "canonicalStop": "Banashankari",
+      "lat": 12.9154,
+      "lng": 77.5736,
+      "metroStation": "Banashankari Metro Station (Green Line)",
+      "metroLine": "Green Line",
+      "defaultBay": "Banashankari TTMC Platform 3",
+      "boardingNote": "Starting hub for 500-CA (to Kadugodi) and Green Line Metro."
+    },
+    {
+      "id": "electronic_city",
+      "name": "Electronic City Phase 1 / Wipro Gate",
+      "canonicalStop": "Electronic City",
+      "lat": 12.8452,
+      "lng": 77.6602,
+      "metroStation": "Electronic City / Konappana Agrahara Metro (Yellow Line)",
+      "metroLine": "Yellow Line",
+      "defaultBay": "Electronic City Elevated Expressway Bay 1",
+      "boardingNote": "Connected via Hosur Road (G-4, 356-CW, 600-F), Yellow Line Metro & Airport KIA-8."
+    },
+    {
+      "id": "hebbal",
+      "name": "Hebbal Flyover & Ring Road Junction",
+      "canonicalStop": "Hebbal",
+      "lat": 13.0358,
+      "lng": 77.597,
+      "metroStation": "Yeshwanthpur / Majestic Metro (via 276 / 401-K)",
+      "metroLine": "Green Line",
+      "defaultBay": "Hebbal Bridge ORR Bay 2",
+      "boardingNote": "Northern terminus for 500-D; major Airport (KIA-8 / KIA-9) and North ORR hub."
+    },
+    {
+      "id": "nagawara",
+      "name": "Nagawara / Manyata Tech Park Junction",
+      "canonicalStop": "Nagawara",
+      "lat": 13.0422,
+      "lng": 77.6136,
+      "metroStation": "KR Puram / Yeshwanthpur Metro (via 500-D)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Manyata Gate ORR Stop",
+      "boardingNote": "Served by 500-D and 290-E along North Outer Ring Road."
+    },
+    {
+      "id": "yelahanka",
+      "name": "Yelahanka Old Town / Nesara Junction",
+      "canonicalStop": "Yelahanka",
+      "lat": 13.1007,
+      "lng": 77.5963,
+      "metroStation": "Yeshwanthpur / Majestic Metro (via 401-K / 285-M)",
+      "metroLine": "Green Line",
+      "defaultBay": "Yelahanka Satellite Town Bay 1",
+      "boardingNote": "Direct Airport Road (Bellary Road) corridor connecting Hebbal, Majestic & KIA."
+    },
+    {
+      "id": "yeshwanthpur",
+      "name": "Yeshwanthpur TTMC, Railway & Metro Station",
+      "canonicalStop": "Yeshwanthpur",
+      "lat": 13.0238,
+      "lng": 77.5529,
+      "metroStation": "Yeshwanthpur Metro Station (Green Line)",
+      "metroLine": "Green Line",
+      "defaultBay": "Yeshwanthpur TTMC Bay 5",
+      "boardingNote": "Major Green Line Metro, Railway, and West/North BMTC hub."
+    },
+    {
+      "id": "rajajinagar",
+      "name": "Rajajinagar Navarang / Metro Station",
+      "canonicalStop": "Rajajinagar",
+      "lat": 12.9982,
+      "lng": 77.553,
+      "metroStation": "Rajajinagar Metro Station (Green Line)",
+      "metroLine": "Green Line",
+      "defaultBay": "Navarang Junction Stop",
+      "boardingNote": "Direct Green Line Metro to Majestic, Yeshwanthpur, Jayanagar & Banashankari."
+    },
+    {
+      "id": "vijayanagar",
+      "name": "Vijayanagar TTMC & Purple Line Metro",
+      "canonicalStop": "Vijayanagar",
+      "lat": 12.9716,
+      "lng": 77.5332,
+      "metroStation": "Vijayanagar Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Vijayanagar TTMC Bay 2",
+      "boardingNote": "Direct Purple Line connection to Majestic, MG Road, Indiranagar & Kadugodi."
+    },
+    {
+      "id": "kengeri",
+      "name": "Kengeri TTMC & Purple Line Metro",
+      "canonicalStop": "Kengeri",
+      "lat": 12.9081,
+      "lng": 77.4827,
+      "metroStation": "Kengeri Metro Station (Purple Line)",
+      "metroLine": "Purple Line",
+      "defaultBay": "Kengeri TTMC Bay 1",
+      "boardingNote": "Western Purple Line hub and NICE Road / ORR connector (500-A)."
+    },
+    {
+      "id": "airport_kia",
+      "name": "Kempegowda International Airport (KIA)",
+      "canonicalStop": "Kempegowda International Airport",
+      "lat": 13.1986,
+      "lng": 77.7066,
+      "metroStation": "No Direct Metro Yet — Board BMTC Vayu Vajra KIA-8 / KIA-9",
+      "metroLine": "Airport Express",
+      "defaultBay": "KIA BMTC Vayu Vajra Terminal Bay",
+      "boardingNote": "Served 24/7 by BMTC Vayu Vajra AC buses (KIA-8, KIA-9)."
+    }
+  ],
+  "routes": [
+    {
+      "routeNumber": "500-CA",
+      "operator": "BMTC Outer Ring Road (Banashankari – Kadugodi via HSR & Marathahalli)",
+      "stops": [
+        "Banashankari",
+        "JP Nagar",
+        "BTM Layout",
+        "Central Silk Board",
+        "HSR Layout",
+        "Bellandur",
+        "Marathahalli",
+        "KR Puram",
+        "Hoodi",
+        "ITPL",
+        "Kadugodi"
+      ],
+      "frequencyEstimate": "68 trips/day • Estimated every 10–15 mins",
+      "avgMinsPerStop": 6
+    },
+    {
+      "routeNumber": "500-D",
+      "operator": "BMTC Outer Ring Road (Central Silk Board – HSR – Hebbal)",
+      "stops": [
+        "Central Silk Board",
+        "HSR Layout",
+        "Bellandur",
+        "Marathahalli",
+        "KR Puram",
+        "Nagawara",
+        "Hebbal"
+      ],
+      "frequencyEstimate": "142 trips/day • Estimated every 5–8 mins",
+      "avgMinsPerStop": 6
+    },
+    {
+      "routeNumber": "500-A",
+      "operator": "BMTC Kengeri – Banashankari – Silk Board – HSR – Bellandur",
+      "stops": [
+        "Kengeri",
+        "Banashankari",
+        "BTM Layout",
+        "Central Silk Board",
+        "HSR Layout",
+        "Bellandur"
+      ],
+      "frequencyEstimate": "44 trips/day • Estimated every 15 mins",
+      "avgMinsPerStop": 8
+    },
+    {
+      "routeNumber": "342-F",
+      "operator": "BMTC KR Market – Corporation – Koramangala – HSR Layout – Bellandur",
+      "stops": ["Corporation", "Koramangala", "HSR Layout", "Bellandur"],
+      "frequencyEstimate": "52 trips/day • Estimated every 12–15 mins",
+      "avgMinsPerStop": 7
+    },
+    {
+      "routeNumber": "340-C",
+      "operator": "BMTC Shivajinagar – Indiranagar – Domlur – Koramangala – HSR Layout",
+      "stops": [
+        "Shivajinagar",
+        "Indiranagar",
+        "Domlur",
+        "Koramangala",
+        "HSR Layout"
+      ],
+      "frequencyEstimate": "40 trips/day • Estimated every 15 mins",
+      "avgMinsPerStop": 7
+    },
+    {
+      "routeNumber": "335-E",
+      "operator": "BMTC Majestic – MG Road – Domlur – Marathahalli – ITPL – Kadugodi",
+      "stops": [
+        "Majestic",
+        "Corporation",
+        "MG Road",
+        "Domlur",
+        "Marathahalli",
+        "Kundalahalli",
+        "ITPL",
+        "Kadugodi"
+      ],
+      "frequencyEstimate": "118 trips/day • Estimated every 8–12 mins",
+      "avgMinsPerStop": 7
+    },
+    {
+      "routeNumber": "314-D / 315-K",
+      "operator": "BMTC Majestic – Shivajinagar – MG Road – Indiranagar – Baiyappanahalli",
+      "stops": [
+        "Majestic",
+        "Shivajinagar",
+        "MG Road",
+        "Indiranagar",
+        "Baiyappanahalli"
+      ],
+      "frequencyEstimate": "64 trips/day • Estimated every 10–14 mins",
+      "avgMinsPerStop": 8
+    },
+    {
+      "routeNumber": "G-4 / 356-CW",
+      "operator": "BMTC Majestic – MG Road – Koramangala – Silk Board – Electronic City",
+      "stops": [
+        "Majestic",
+        "Corporation",
+        "MG Road",
+        "Koramangala",
+        "Central Silk Board",
+        "Electronic City"
+      ],
+      "frequencyEstimate": "96 trips/day • Estimated every 8–12 mins",
+      "avgMinsPerStop": 8
+    },
+    {
+      "routeNumber": "201-R",
+      "operator": "BMTC Banashankari – Koramangala – Domlur – Indiranagar – Shivajinagar",
+      "stops": [
+        "Banashankari",
+        "Jayanagar",
+        "BTM Layout",
+        "Central Silk Board",
+        "Koramangala",
+        "Domlur",
+        "Indiranagar",
+        "Shivajinagar"
+      ],
+      "frequencyEstimate": "76 trips/day • Estimated every 10–15 mins",
+      "avgMinsPerStop": 7
+    },
+    {
+      "routeNumber": "304-E / 500-F",
+      "operator": "BMTC Baiyappanahalli – KR Puram – Hoodi – ITPL – Kadugodi",
+      "stops": ["Baiyappanahalli", "KR Puram", "Hoodi", "ITPL", "Kadugodi"],
+      "frequencyEstimate": "88 trips/day • Estimated every 7–10 mins",
+      "avgMinsPerStop": 6
+    },
+    {
+      "routeNumber": "KIA-8 / KIA-8C",
+      "operator": "BMTC Vayu Vajra ORR Airport Express (Electronic City – HSR – Marathahalli – KIA)",
+      "stops": [
+        "Electronic City",
+        "Central Silk Board",
+        "HSR Layout",
+        "Bellandur",
+        "Marathahalli",
+        "KR Puram",
+        "Nagawara",
+        "Hebbal",
+        "Yelahanka",
+        "Kempegowda International Airport"
+      ],
+      "frequencyEstimate": "54 trips/day • Estimated every 15–20 mins",
+      "avgMinsPerStop": 8
+    },
+    {
+      "routeNumber": "KIA-9",
+      "operator": "BMTC Vayu Vajra Majestic – Hebbal – Yelahanka – Airport Express",
+      "stops": [
+        "Majestic",
+        "Hebbal",
+        "Yelahanka",
+        "Kempegowda International Airport"
+      ],
+      "frequencyEstimate": "60 trips/day • Estimated every 15 mins",
+      "avgMinsPerStop": 14
+    },
+    {
+      "routeNumber": "401-K",
+      "operator": "BMTC Kengeri – Vijayanagar – Rajajinagar – Yeshwanthpur – Hebbal – Yelahanka",
+      "stops": [
+        "Kengeri",
+        "Vijayanagar",
+        "Rajajinagar",
+        "Yeshwanthpur",
+        "Hebbal",
+        "Yelahanka"
+      ],
+      "frequencyEstimate": "58 trips/day • Estimated every 12–15 mins",
+      "avgMinsPerStop": 9
+    },
+    {
+      "routeNumber": "276 / 285-M",
+      "operator": "BMTC Majestic – Rajajinagar – Yeshwanthpur – Hebbal – Yelahanka",
+      "stops": [
+        "Majestic",
+        "Rajajinagar",
+        "Yeshwanthpur",
+        "Hebbal",
+        "Yelahanka"
+      ],
+      "frequencyEstimate": "92 trips/day • Estimated every 8–12 mins",
+      "avgMinsPerStop": 9
+    },
+    {
+      "routeNumber": "215-H",
+      "operator": "BMTC JP Nagar – Banashankari – Jayanagar – Corporation – Majestic",
+      "stops": [
+        "JP Nagar",
+        "Banashankari",
+        "Jayanagar",
+        "Corporation",
+        "Majestic"
+      ],
+      "frequencyEstimate": "74 trips/day • Estimated every 10–12 mins",
+      "avgMinsPerStop": 8
+    },
+    {
+      "routeNumber": "600-F",
+      "operator": "BMTC Banashankari – JP Nagar – BTM Layout – Silk Board – Electronic City",
+      "stops": [
+        "Banashankari",
+        "JP Nagar",
+        "BTM Layout",
+        "Central Silk Board",
+        "Electronic City"
+      ],
+      "frequencyEstimate": "48 trips/day • Estimated every 12–16 mins",
+      "avgMinsPerStop": 9
+    },
+    {
+      "routeNumber": "290-E",
+      "operator": "BMTC Shivajinagar – Nagawara – KR Puram",
+      "stops": ["Shivajinagar", "Nagawara", "KR Puram"],
+      "frequencyEstimate": "50 trips/day • Estimated every 14 mins",
+      "avgMinsPerStop": 10
+    },
+    {
+      "routeNumber": "250-I",
+      "operator": "BMTC Vijayanagar – Rajajinagar – Majestic",
+      "stops": ["Vijayanagar", "Rajajinagar", "Majestic"],
+      "frequencyEstimate": "82 trips/day • Estimated every 10 mins",
+      "avgMinsPerStop": 8
+    }
+  ]
+}
