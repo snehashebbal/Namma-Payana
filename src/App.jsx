@@ -438,9 +438,11 @@ function blobToBase64(blob) {
 }
 
 async function transcribeAndDetectLanguageFromAudio(audioBlob, mimeType = 'audio/webm', maxRetries = 2) {
-  const apiKey = '';
+  const apiKey = import.meta.env.VITE_GEMINI_API_KEY || '';
+  if (!apiKey) {
+    throw new Error('API key not set. Please use the Interactive Demo Scenarios below to test the app without an API key.');
+  }
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${apiKey}`;
-  const base64Audio = await blobToBase64(audioBlob);
 
   const payload = {
     contents: [
@@ -566,9 +568,12 @@ function sanitizeForSpeech(rawText) {
 }
 
 async function synthesizeGeminiMultilingualTTS(text, langCode = 'en-IN', maxRetries = 2) {
-  const apiKey = '';
+  const apiKey = import.meta.env.VITE_GEMINI_API_KEY || '';
+  if (!apiKey) {
+    // If no API key, silently fall back to browser speech synthesis instead of throwing an error
+    throw new Error('TTS API key not set');
+  }
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_TTS_MODEL}:generateContent?key=${apiKey}`;
-
   const cleanText = sanitizeForSpeech(text);
   const voiceName = langCode.startsWith('te') || langCode.startsWith('kn') ? 'Aoede' : 'Kore';
 
@@ -631,7 +636,10 @@ async function synthesizeGeminiMultilingualTTS(text, langCode = 'en-IN', maxRetr
 }
 
 async function callGeminiWithRetry(payload, maxRetries = 3) {
-  const apiKey = '';
+  const apiKey = import.meta.env.VITE_GEMINI_API_KEY || '';
+  if (!apiKey) {
+    throw new Error('API key not set. Configure VITE_GEMINI_API_KEY in your environment or use Demo Scenarios.');
+  }
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${apiKey}`;
 
   let attempt = 0;
